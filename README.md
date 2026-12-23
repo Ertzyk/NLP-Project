@@ -7,8 +7,8 @@ A modular Python implementation of classical Natural Language Processing pipelin
 | Module | Directory | Scope & Implementation |
 | :--- | :--- | :--- |
 | **1. Statistical & Information-Theoretic Analysis** | `src/stats/` | 100k+ word Latvian Wikipedia corpus: letter frequencies, prefix-free Huffman coding & Shannon entropy, Zipf's law log-log OLS power-law fit, 90% corpus coverage vocabulary, and word co-occurrence neighborhood graph. |
-| **2. Rule-Based SVO Syntax Generator** | `src/syntax/` | Pure-Python finite-state English verb-phrase engine over a 300-word lexicon (100 nouns, 100 verbs, 100 adjectives). Supports transitive, intransitive, and reflexive verbs, personal pronouns, determiner agreement, active/passive voice, and all 16 tense/conditional × mood paradigms (100 forms per base clause). |
-| **3. Semantic Clustering via Kohonen SOM** | `src/semantics/` | Dependency-parsed Verb–Object (VO) matrix (1,000 nouns × 100 transitive verbs; 40,419 pairs) streamed from English Wikipedia via `spaCy`, log-compressed and L2-normalized, then clustered using a from-scratch vectorized NumPy 5×10 (50-neuron) Self-Organizing Map (50/50 active neurons, QE = 0.7740). |
+| **2. Rule-Based SVO Syntax Generator** | `src/syntax/` | Pure-Python finite-state English verb-phrase engine over a 300-word lexicon (100 nouns, 100 verbs, 100 adjectives). Supports transitive, intransitive, and reflexive verbs, personal pronouns, determiner agreement, active/passive voice, and all 16 tense/conditional x mood paradigms (100 forms per base clause). |
+| **3. Semantic Clustering via Kohonen SOM** | `src/semantics/` | Dependency-parsed Verb–Object (VO) matrix (1,000 nouns x 100 transitive verbs; 40,419 pairs) streamed from English Wikipedia via `spaCy`, log-compressed and L2-normalized, then clustered using a from-scratch vectorized NumPy 5x10 (50-neuron) Self-Organizing Map (50/50 active neurons, QE = 0.7740). |
 
 ## Results Preview
 
