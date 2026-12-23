@@ -1,7 +1,7 @@
 import argparse
 from src.stats.runner import run_stats
 from src.syntax.runner import run_syntax
-
+from src.semantics.runner import run_semantics
 
 def main() -> None:
     parser = argparse.ArgumentParser(description = "NLP Project CLI")
@@ -14,7 +14,7 @@ def main() -> None:
     elif args.part == 2:
         run_syntax()
     elif args.part == 3:
-        raise NotImplementedError("Part 3 (Kohonen SOM semantics) not implemented yet.")
+        run_semantics()
 
 
 if __name__ == "__main__":

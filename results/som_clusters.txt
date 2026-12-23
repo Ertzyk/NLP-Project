@@ -1,0 +1,207 @@
+KOHONEN SOM SEMANTIC CLUSTERING (50 NEURONS)
+Nouns analyzed       : 1000
+Transitive verbs     : 100
+Total VO counts      : 40,419
+Active neurons       : 50 / 50
+Dead neurons (empty) : 0 / 50
+Quantization error   : 0.7740
+
+Neuron 00 (0,0) - 27 nouns
+  Top verbs : receive, earn, obtain, award, grant
+  Nouns     : diploma, doctorate, bachelor, nomination, accolade, acclaim, grant, degree, praise, honour, certificate, assistance, commission, certification, charter, honor, funding, patent, award, rating, phd, permission, notice, credit, score, visa, star
+
+Neuron 01 (0,1) - 13 nouns
+  Top verbs : receive, earn, gain, obtain, win
+  Nouns     : approval, recognition, vote, support, right, status, distinction, license, citizenship, nickname, privilege, contract, living
+
+Neuron 02 (0,2) - 17 nouns
+  Top verbs : win, gain, earn, achieve, secure
+  Nouns     : place, promotion, title, seat, victory, scholarship, majority, point, spot, gain, respect, allegiance, freedom, win, success, job, finish
+
+Neuron 03 (0,3) - 27 nouns
+  Top verbs : win, lose, enter, earn, award
+  Nouns     : bracelet, championship, pennant, cup, bronze, silver, gold, medal, trophy, race, battle, contest, election, tournament, competition, prize, crown, fight, cap, division, reelection, classification, war, heart, vase, leg, trip
+
+Neuron 04 (0,4) - 11 nouns
+  Top verbs : win, play, lose, spend, enter
+  Nouns     : game, match, season, playoff, total, half, quarter, league, event, player, trick
+
+Neuron 05 (0,5) - 31 nouns
+  Top verbs : play, feature, kill, perform, meet
+  Nouns     : hockey, baseball, cricket, basketball, football, bass, drum, host, guitar, blue, instrument, role, violin, piano, show, minute, sport, lead, sister, tone, card, winner, mix, concert, career, ball, defence, hit, dance, couple, defense
+
+Neuron 06 (0,6) - 10 nouns
+  Top verbs : play, meet, increase, reduce, determine
+  Nouns     : probability, requirement, need, safety, demand, writer, agent, criterion, champion, question
+
+Neuron 07 (0,7) - 29 nouns
+  Top verbs : increase, reduce, improve, maintain, determine
+  Nouns     : speed, effectiveness, rate, efficiency, level, weight, size, frequency, risk, stability, flow, security, power, activity, quality, pressure, growth, chance, production, capacity, presence, concentration, strength, capability, awareness, communication, symptom, influence, cost
+
+Neuron 08 (0,8) - 22 nouns
+  Top verbs : develop, improve, describe, maintain, increase
+  Nouns     : relationship, ability, use, infrastructure, economy, performance, condition, standard, relation, behavior, sense, disease, institution, tie, feeling, skill, procedure, software, algorithm, health, resource, resistance
+
+Neuron 09 (0,9) - 23 nouns
+  Top verbs : study, develop, describe, teach, support
+  Nouns     : philosophy, mathematic, architecture, theory, art, science, method, law, technique, theology, technology, history, engineering, literature, phenomenon, management, medicine, evolution, practice, composition, subject, disorder, origin
+
+Neuron 10 (1,0) - 34 nouns
+  Top verbs : receive, accept, undergo, earn, seek
+  Nouns     : payment, review, education, pension, treatment, sentence, publicity, share, gift, yard, instruction, training, appointment, designation, criticism, grade, offer, threat, check, invitation, visitor, reading, teaching, news, percentage, coverage, suspension, jersey, touchdown, pass, lesson, call, renovation, surgery
+
+Neuron 11 (1,1) - 15 nouns
+  Top verbs : receive, gain, seek, grant, maintain
+  Nouns     : entry, aid, protection, employment, opportunity, attention, help, command, lot, fund, exposure, monopoly, authority, investment, refuge
+
+Neuron 12 (1,2) - 28 nouns
+  Top verbs : gain, seek, win, secure, acquire
+  Nouns     : popularity, independence, control, acceptance, throne, notoriety, reputation, fame, autonomy, access, understanding, advantage, experience, currency, trust, territory, ground, revenge, wealth, following, importance, qualification, possession, hand, ally, post, knowledge, peace
+
+Neuron 13 (1,3) - 5 nouns
+  Top verbs : win, gain, lose, follow, spend
+  Nouns     : case, term, cycle, love, fan
+
+Neuron 14 (1,4) - 14 nouns
+  Top verbs : spend, serve, describe, play, kill
+  Nouns     : year, time, day, remainder, rest, week, night, childhood, month, winter, summer, hour, period, purpose
+
+Neuron 15 (1,5) - 27 nouns
+  Top verbs : kill, play, lose, meet, support
+  Nouns     : man, people, mother, soldier, woman, patient, child, brother, boy, girl, member, father, officer, wife, parent, friend, bird, person, prisoner, bacteria, leader, son, worker, enemy, million, thousand, daughter
+
+Neuron 16 (1,6) - 4 nouns
+  Top verbs : reach, kill, meet, play, achieve
+  Nouns     : proportion, objective, student, goal
+
+Neuron 17 (1,7) - 11 nouns
+  Top verbs : maintain, increase, reduce, change, reach
+  Nouns     : number, value, distance, population, balance, measure, depth, membership, increase, outcome, contact
+
+Neuron 18 (1,8) - 29 nouns
+  Top verbs : change, develop, describe, maintain, adopt
+  Nouns     : structure, policy, format, tradition, rule, view, meaning, life, behaviour, focus, aspect, difference, strategy, order, identity, way, nature, belief, sign, attitude, setting, taste, location, faith, characteristic, direction, lifestyle, face, mind
+
+Neuron 19 (1,9) - 19 nouns
+  Top verbs : develop, create, describe, study, introduce
+  Nouns     : system, style, language, concept, model, design, code, approach, pattern, variation, idea, principle, problem, mechanism, regulation, circuit, formation, symbol, adaptation
+
+Neuron 20 (2,0) - 15 nouns
+  Top verbs : pay, receive, raise, write, increase
+  Nouns     : homage, visit, salary, wage, tribute, sum, fee, taxis, debt, money, tax, bill, price, contribution, penalty
+
+Neuron 21 (2,1) - 12 nouns
+  Top verbs : receive, send, wear, produce, grant
+  Nouns     : signal, information, message, response, request, tape, benefit, messenger, clothing, uniform, appeal, clothe
+
+Neuron 22 (2,2) - 18 nouns
+  Top verbs : sign, grant, follow, gain, discover
+  Nouns     : petition, lease, deal, extension, passage, plot, convention, spell, ownership, treaty, draw, funeral, wish, truth, planet, inspiration, similarity, try
+
+Neuron 23 (2,3) - 24 nouns
+  Top verbs : follow, suffer, avoid, face, accept
+  Nouns     : failure, defeat, destruction, death, injury, loss, damage, decline, adventure, relegation, casualty, recommendation, stroke, path, guideline, fate, trend, conquest, religion, fire, suit, advice, challenge, fact
+
+Neuron 24 (2,4) - 26 nouns
+  Top verbs : announce, mark, follow, complete, support
+  Nouns     : launch, merger, discovery, return, resignation, creation, retirement, change, sale, transfer, start, plan, release, birth, acquisition, date, intention, establishment, conversion, construction, scheme, beginning, shift, transition, anniversary, engagement
+
+Neuron 25 (2,5) - 5 nouns
+  Top verbs : reach, announce, mark, kill, follow
+  Nouns     : end, decision, attempt, run, desire
+
+Neuron 26 (2,6) - 30 nouns
+  Top verbs : reach, achieve, enter, follow, represent
+  Nouns     : maturity, quarterfinal, semifinal, peak, semi, final, junction, age, coast, ranking, height, completion, orbit, round, extent, chart, target, conclusion, base, river, surface, stage, limit, single, agreement, temperature, audience, resident, foot, resolution
+
+Neuron 27 (2,7) - 8 nouns
+  Top verbs : reach, represent, describe, create, produce
+  Nouns     : state, position, length, zone, distribution, percent, king, vowel
+
+Neuron 28 (2,8) - 24 nouns
+  Top verbs : create, describe, produce, represent, feature
+  Nouns     : sound, element, form, type, set, character, object, shape, color, content, effect, sequence, animal, substance, specie, figure, angle, thing, tree, quantity, colour, entity, motion, voice
+
+Neuron 29 (2,9) - 35 nouns
+  Top verbs : create, feature, produce, develop, describe
+  Nouns     : image, robot, atmosphere, habitat, climate, tool, environment, kind, world, scene, genre, organism, variable, painting, picture, artwork, appearance, file, situation, field, map, cell, conflict, alphabet, one, website, logo, organ, definition, platform, application, reference, electron, confusion, advertisement
+
+Neuron 30 (3,0) - 12 nouns
+  Top verbs : write, publish, receive, represent, produce
+  Nouns     : letter, note, word, datum, name, formula, string, statement, constitution, consonant, lock, century
+
+Neuron 31 (3,1) - 9 nouns
+  Top verbs : produce, write, publish, release, feature
+  Nouns     : result, record, feature, document, hundred, vision, issue, finding, selection
+
+Neuron 32 (3,2) - 17 nouns
+  Top verbs : produce, record, add, avoid, feature
+  Nouns     : source, wave, bit, key, interpretation, pitch, step, demo, error, combination, heat, tackle, detail, cover, session, festival, assist
+
+Neuron 33 (3,3) - 7 nouns
+  Top verbs : pass, carry, follow, feature, produce
+  Nouns     : act, phase, arrangement, examination, legislation, exam, emphasis
+
+Neuron 34 (3,4) - 21 nouns
+  Top verbs : support, present, feature, follow, complete
+  Nouns     : program, argument, expansion, interface, proposal, exhibition, process, segment, claim, option, evidence, module, marriage, artist, bid, programme, opinion, possibility, mode, notion, drive
+
+Neuron 35 (3,5) - 10 nouns
+  Top verbs : support, lead, join, attend, conduct
+  Nouns     : development, existence, cause, course, discussion, meeting, workshop, conference, talk, concern
+
+Neuron 36 (3,6) - 4 nouns
+  Top verbs : reach, form, join, represent, lead
+  Nouns     : rank, arm, wall, class
+
+Neuron 37 (3,7) - 20 nouns
+  Top verbs : form, represent, create, establish, reach
+  Nouns     : district, area, family, country, region, town, pair, stop, border, example, connection, constituency, domain, matter, boundary, ion, province, edge, nation, chapter
+
+Neuron 38 (3,8) - 7 nouns
+  Top verbs : create, represent, build, form, enter
+  Nouns     : body, space, culture, part, portion, link, spirit
+
+Neuron 39 (3,9) - 26 nouns
+  Top verbs : sell, purchase, create, buy, build
+  Nouns     : product, car, equipment, land, building, hotel, site, island, property, machine, unit, asset, copy, estate, item, computer, stake, ticket, stock, block, brand, bar, interest, coin, franchise, acre
+
+Neuron 40 (4,0) - 33 nouns
+  Top verbs : write, publish, produce, read, create
+  Nouns     : treatise, essay, novel, article, biography, poem, memoir, book, story, poetry, column, screenplay, account, play, autobiography, text, paper, description, script, thesis, lyric, equation, commentary, speech, introduction, tract, volume, magazine, verse, opera, newspaper, journal, strip
+
+Neuron 41 (4,1) - 23 nouns
+  Top verbs : produce, write, release, feature, publish
+  Nouns     : material, work, series, film, report, collection, version, episode, music, track, song, movie, variety, album, video, piece, soundtrack, documentary, theme, list, recording, edition, specification
+
+Neuron 42 (4,2) - 30 nouns
+  Top verbs : produce, carry, release, feature, add
+  Nouns     : offspring, ton, oil, vehicle, newscast, acid, energy, output, range, particle, oxygen, component, atom, protein, good, revenue, amount, crop, engine, food, individual, solution, sample, seed, light, gas, collaboration, generation, average, reaction
+
+Neuron 43 (4,3) - 24 nouns
+  Top verbs : carry, produce, develop, feature, support
+  Nouns     : programming, weapon, bomb, gun, supply, load, traffic, missile, head, water, aircraft, passenger, mixture, camera, execution, gene, responsibility, blood, flag, mark, rock, air, rocket, tourist
+
+Neuron 44 (4,4) - 23 nouns
+  Top verbs : perform, carry, conduct, support, complete
+  Nouns     : survey, research, experiment, duty, task, operation, study, action, analysis, test, translation, landing, computation, trial, function, investigation, integration, flight, reform, calculation, ceremony, interview, comparison
+
+Neuron 45 (4,5) - 23 nouns
+  Top verbs : lead, join, support, launch, carry
+  Nouns     : expedition, rebellion, campaign, revolt, effort, mission, project, attack, invasion, movement, raid, strike, tour, assault, charge, table, channel, vocal, troop, fighter, delegation, struggle, west
+
+Neuron 46 (4,6) - 24 nouns
+  Top verbs : join, form, lead, create, establish
+  Nouns     : group, team, party, faction, band, force, army, club, squad, company, society, board, crew, regiment, firm, organization, staff, wing, fleet, label, faculty, cast, tribe, opposition
+
+Neuron 47 (4,7) - 32 nouns
+  Top verbs : form, establish, create, join, build
+  Nouns     : committee, coalition, government, basis, alliance, colony, branch, compound, ensemble, union, layer, bond, friendship, complex, partnership, network, settlement, foundation, core, framework, molecule, dynasty, association, scale, algebra, ring, section, barrier, administration, chain, loop, expectation
+
+Neuron 48 (4,8) - 34 nouns
+  Top verbs : enter, establish, build, open, form
+  Nouns     : hospital, monastery, city, market, hall, church, studio, empire, center, community, camp, school, village, kingdom, office, service, stand, museum, device, room, industry, court, college, capital, trade, residence, port, headquarters, window, politic, train, eye, plea, route
+
+Neuron 49 (4,9) - 28 nouns
+  Top verbs : build, enter, open, sell, establish
+  Nouns     : house, station, home, plant, campus, factory, library, facility, business, fort, centre, fortress, temple, farm, bridge, mill, castle, line, prototype, boat, ship, road, tractor, tank, shop, bus, store, door
